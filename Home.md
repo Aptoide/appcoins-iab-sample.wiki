@@ -23,26 +23,41 @@ On-chain payments are done using AppCoins (APPC) and Ether (ETH) to pay the fee.
 1. Open your app and choose to make an in-app purchase and a wallet dialog will appear for you to confirm the cost.
 
 ![On-chain buy dialog](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/on_chain_buy_dialog.jpg)
+
 _On-chain buy dialog_
 
 
 2. Press Buy on the dialog and wait for the purchase to finish.
 
 ![Buy progress](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/buy_progress.jpg)
+
 _On-chain purchase progress_
+
+
 ![Item received](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/item_received.jpg)
+
 _On-chain item received_
 
 
 3. Confirm your purchase on the AppCoins BDS Wallet or at [APPC Explorer website](https://appcexplorer.io/). If you choose to use APPC Explorer, you can use the search bar on the top right corner to search for your wallet address. You can refer to the reference images below with an example of a search result both for the AppCoins BDS Wallet and APPC Explorer.
 
 ![APPC Explorer Search bar](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/appc_explorer_search.png)
+
 _APPC Explorer Search bar_
+
+
 ![Search results](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/search_results.png)
+
 _Search results_
+
+
 ![Transaction details](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/transaction_details.png)
+
 _Transaction details in APPC Explorer_
+
+
 ![Wallet confirmation](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/on_chain_wallet_confirmation.jpg)
+
 _AppCoins BDS Wallet confirmation_
 
 
