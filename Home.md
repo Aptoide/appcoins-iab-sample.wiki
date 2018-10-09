@@ -73,28 +73,49 @@ Create a wallet in the AppCoins BDS Wallet. This wallet must not have ETH or APP
 1. Open your app and choose to make an in-app purchase and a wallet dialog will appear for you to confirm the cost. 
 
 2. Press Buy on the dialog and you will be presented with a form to introduce your credit card details.
+
 ![Off-chain buy dialog](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/off_chain_buy_dialog.jpg)
+
+
 _Off-chain buy dialog_
 
 
 3. Fill in the form and confirm your purchase by pressing BUY.
+
 ![Credit card form](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/credit_card_form.jpg)
+
+
 _Credit card form_
 
 
 4. Wait for the process to finish (this will take about 2 seconds) and you'll be directed to your app once again now with the item you just bought.
+
 ![Item received](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/item_received.jpg)
+
+
 _Off-chain item received_
 
 
 5. Confirm your purchase on the AppCoins BDS Wallet or at [APPC Explorer website](https://appcexplorer.io/). If you choose to use APPC Explorer, you can use the search bar on the top right corner to search for your wallet address. You can refer to the reference images below with an example of a search result both for the AppCoins BDS Wallet and APPC Explorer.
+
 ![APPC Explorer Search bar](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/appc_explorer_search.png)
+
+
 _APPC Explorer Search bar_
+
 ![Search results](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/search_results.png)
+
+
 _Search results_
+
 ![Transaction details](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/transaction_details.png)
+
+
 _Transaction details in APPC Explorer_
+
 ![Wallet confirmation](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/off_chain_wallet_confirmation.jpg)
+
+
 _AppCoins BDS Wallet confirmation_
 
 
