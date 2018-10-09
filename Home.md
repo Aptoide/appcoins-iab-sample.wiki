@@ -69,6 +69,8 @@ _AppCoins BDS Wallet confirmation_
 ### Testing the Off-Chain Flow (pay with credit card)
 **Requirements:**
 Create a wallet in the AppCoins BDS Wallet. This wallet must not have ETH or APPC.
+
+
 **Steps:**
 1. Open your app and choose to make an in-app purchase and a wallet dialog will appear for you to confirm the cost. 
 
