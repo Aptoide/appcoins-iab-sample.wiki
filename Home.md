@@ -3,6 +3,7 @@
 ## Introduction
 As the sandbox environment is still under development, testing the SDK integration on your app can be done using the production environment with a certain configuration.
 
+
 ## On-chain (pay in crypto) VS Off-chain (pay with credit card)
 When you make an in-app purchase, the AppCoins BDS Wallet will choose the payment method according to your balance:
 * Wallet with APPC and the necessary Ether for the purchase?  You’ll be directed to the on-chain flow (pay in crypto). 
@@ -22,11 +23,15 @@ On-chain payments are done using AppCoins (APPC) and Ether (ETH) to pay the fee.
 1. Open your app and choose to make an in-app purchase and a wallet dialog will appear for you to confirm the cost.
 ![On-chain buy dialog](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/on_chain_buy_dialog.jpg)
 _On-chain buy dialog_
+
+
 2. Press Buy on the dialog and wait for the purchase to finish.
 ![Buy progress](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/buy_progress.jpg)
 _On-chain purchase progress_
 ![Item received](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/item_received.jpg)
 _On-chain item received_
+
+
 3. Confirm your purchase on the AppCoins BDS Wallet or at [APPC Explorer website](https://appcexplorer.io/). If you choose to use APPC Explorer, you can use the search bar on the top right corner to search for your wallet address. You can refer to the reference images below with an example of a search result both for the AppCoins BDS Wallet and APPC Explorer.
 ![APPC Explorer Search bar](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/appc_explorer_search.png)
 _APPC Explorer Search bar_
@@ -36,6 +41,8 @@ _Search results_
 _Transaction details in APPC Explorer_
 ![Wallet confirmation](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/on_chain_wallet_confirmation.jpg)
 _AppCoins BDS Wallet confirmation_
+
+
 4. Check your balance in your BDS Account [here](https://developers.blockchainds.com/wallet/depositAppc) under the "Current deposit address".
 
 ***
