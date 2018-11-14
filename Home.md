@@ -5,4 +5,4 @@ AppCoins BDS implementation:
 
 AppCoins BDS Testing:
 * [IAP testing](https://github.com/Aptoide/appcoins-iab-sample/wiki/IAP-testing)
-* [Rewards/User acquisition testing](https://github.com/Aptoide/appcoins-iab-sample/wiki/Rewards-testing)
+* [To be written - Rewards/User acquisition testing](https://github.com/Aptoide/appcoins-iab-sample/wiki/Rewards-testing)
