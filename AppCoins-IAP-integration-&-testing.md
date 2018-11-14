@@ -1,4 +1,3 @@
-# AppCoins IAP integration & testing
 
 AppCoins BDS implementation:
 * [IAP integration (snippets) ](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/search_results.png)
