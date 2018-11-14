@@ -1,6 +1,6 @@
 
 AppCoins BDS implementation:
-* [IAP integration (snippets) ](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/search_results.png)
+* [IAP integration (snippets) ](https://github.com/Aptoide/appcoins-iab-sample/wiki/IAP-integration-(snippets))
 * [Rewards/User acquisition code integration (SDK) ](https://github.com/Aptoide/appcoins-iab-sample/blob/dev/docs/search_results.png)
 
 AppCoins BDS Testing:
@@ -133,5 +133,4 @@ _AppCoins BDS Wallet confirmation_
 
 In APPC Explorer, clicking in the TxID will give you the details of that specific transaction where you can click on “Verify Transaction” and confirm the root hash of the Merkle Tree along with the block number where the transaction was included in the Ethereum main net.
 By verifying this transaction you can confirm that the SDK was correctly integrated with your app.
-
 
