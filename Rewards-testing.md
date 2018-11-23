@@ -34,6 +34,18 @@ _**Steps:**_
 3. Confirm that a new transaction has appeared and the rewards balance updated.
 4. Open the Rewards transaction and click on More to get more details about that specific transaction.
 
+Please, find bellow some screenshots of these steps.
+
+
+Reward processing notification:
+![Reward Processing notification](https://raw.githubusercontent.com/Aptoide/appcoins-iab-sample/dev/docs/processing_reward.jpg)
+
+Reward Received:
+![Rewards received](https://raw.githubusercontent.com/Aptoide/appcoins-iab-sample/dev/docs/reward_received.jpg)
+
+Transaction in wallet:
+![Transaction](https://raw.githubusercontent.com/Aptoide/appcoins-iab-sample/dev/docs/reward_transaction.jpg)
+
 
 ## Campaign details description
 **Total Budget:**
