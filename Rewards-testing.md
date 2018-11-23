@@ -37,18 +37,22 @@ _**Steps:**_
 Please, find bellow some screenshots of these steps.
 
 
-Reward processing notification:
+**Reward processing notification:**
 
 ![Reward Processing notification](https://raw.githubusercontent.com/Aptoide/appcoins-iab-sample/dev/docs/processing_reward.jpg)
 
-Reward Received:
+**Reward Received:**
 
 ![Rewards received](https://raw.githubusercontent.com/Aptoide/appcoins-iab-sample/dev/docs/reward_received.jpg)
 
-Transaction in wallet:
+
+**Transaction in wallet:**
 
 ![Transaction](https://raw.githubusercontent.com/Aptoide/appcoins-iab-sample/dev/docs/reward_transaction.jpg)
 
+
+
+***
 
 ## Campaign details description
 **Total Budget:**
