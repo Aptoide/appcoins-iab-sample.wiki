@@ -27,35 +27,28 @@ To find your BDS public key, you should be registered in BDS Back Office. You sh
 
 In order to use AppCoins, you will need a compliant wallet installed. The following snippets shows how you can prompt the user to install the AppCoins BDS Wallet when not present.
  
-**We recommend you to do this validation when the user intends to do a purchase. By doing so, you avoid misleading the user on stating a purchase without the wallet installed.**
+**We recommend you to do this validation when the user intends to do a purchase. By doing so, you avoid misleading the user on starting a purchase without the wallet installed.**
 
-To do that, first validate if an EIP 681 compatible wallet is installed.
+To do that, first validate if the Appcoins BDS Wallet is installed.
 ```
 if (!hasWalletInstalled(this)) {
     showWalletInstallDialog(this,
     this.getString(R.string.install_wallet_from_iab));
 }
 ```
-**Please note** that other EIP 681 compatible wallets can be available on the users device and in that case no dialog is prompted and the bind with billing service fails. In this case the installed wallet is not compatible with the BDS billing system and also in that case the dialog should be prompted suggesting to the user to install the compatible wallet.
 
-To check if the wallet is installed, build the EIP 681 compatible URI and validate if there is an application that can handle the intent.
+To check if the AppCoins BDS Wallet is installed, try to obtain the information for the wallet applicationId.
 It can be done with the following.
 ```
-public static boolean hasWalletInstalled(Context context) {
-    Intent intent = new Intent(Intent.ACTION_VIEW);
-    Uri uri = Uri.parse("ethereum:");
-    intent.setData(uri);
+  public static boolean hasWalletInstalled(Context context) {
+    PackageManager packageManager = context.getPackageManager();
 
-    return hasHandlerAvailable(intent, context);
-  }
-```
-
-The list of applications that can listen to the intent with the EIP 681 compatible URI is checked to be empty. If it is empty, it means that no application to handle the purchase flow is available.
-```
-public static boolean hasHandlerAvailable(Intent intent, Context context) {
-    PackageManager manager = context.getPackageManager();
-    List<ResolveInfo> infos = manager.queryIntentActivities(intent, 0);
-    return !infos.isEmpty();
+    try {
+      packageManager.getPackageInfo("com.appcoins.wallet", 0);
+      return true;
+    } catch (PackageManager.NameNotFoundException e) {
+      return false;
+    }
   }
 ```
 
