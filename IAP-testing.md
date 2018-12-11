@@ -5,7 +5,7 @@ As the sandbox environment is still under development, testing the SDK integrati
 
 
 ## On-chain VS Off-chain 
-With the release of the AppCoins Wallet version v1.3.0.2 you are now able to choose the payment method that best suits your need. 
+With the release of the AppCoins Wallet version v1.3.0.2 you are able to choose the payment method that best suits your need. 
 Available options:
 * AppCoins - This is the usual On-chain method. It uses Ethereum and AppCoins to make a purchase
 * Credit Card
