@@ -4,10 +4,14 @@
 As the sandbox environment is still under development, testing the SDK integration on your app can be done using the production environment with a certain configuration.
 
 
-## On-chain (pay in crypto) VS Off-chain (pay with credit card)
-When you make an in-app purchase, the AppCoins BDS Wallet will choose the payment method according to your balance:
-* Wallet with APPC and the necessary Ether for the purchase?  You’ll be directed to the on-chain flow (pay in crypto). 
-* Wallet with not APPC nor ETH? You’ll be redirected to the off-chain flow where you’ll be able to buy items inside your app with a credit card.
+## On-chain VS Off-chain 
+With the release of the AppCoins Wallet version v1.3.0.2 you are now able to choose the payment method that best suits your need. 
+Available options:
+* AppCoins - This is the usual On-chain method. It uses Ethereum and AppCoins to make a purchase
+* Credit Card
+* Paypal
+* AppCoins Credits
+
 
 ## How to test
 ### Pre-Requirements:
