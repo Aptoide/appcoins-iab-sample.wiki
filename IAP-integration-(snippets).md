@@ -1,4 +1,4 @@
-AppCoins BDS SDK IAP lets you sell digital content from inside Android apps.
+AppCoins Catappult SDK IAP lets you sell digital content from inside Android apps.
 
 
 ## Architecture
@@ -17,19 +17,19 @@ AppCoinsWallet exposes a Android Service which your app should bind with. Once b
 4. [Purchase Broadcast](#4-purchase-broadcast)
 
 ## Requirements
-### BDS Public Key
+### Catappult Public Key
 
 Just like Google Play IAB, AppCoins IAB also exposes a public key. You should use AppCoins IAB public key to verify your purchases. It works exactly like Google Play IAB key, so you just need to replace one for the other.
 
-To find your BDS public key, you should be registered in BDS Back Office. You should head to [Add App section](https://developers.blockchainds.com/myApps/upload/publicKey) of the BO and add the package name of your app (e.g. com.appcoins.wallet). Please make sure it's the same package name of the APK you'll upload later. Once you insert the package name and click "Next", you should already see your public key.
+To find your Catappult public key, you should be registered in Catappult Back Office. You should head to [Add App section](https://developers.catappult.io/myApps/submission/addApp) of the BO and add the package name of your app (e.g. com.appcoins.wallet). Please make sure it's the same package name of the APK you'll upload later. Once you insert the package name and click "Next", you should already see your public key.
 
 ### Wallet Support
 
-In order to use AppCoins, you will need a compliant wallet installed. The following snippets shows how you can prompt the user to install the AppCoins BDS Wallet when not present.
+In order to use AppCoins, you will need a compliant wallet installed. The following snippets shows how you can prompt the user to install the AppCoins Wallet when not present.
  
 **We recommend you to do this validation when the user intends to do a purchase. By doing so, you avoid misleading the user on starting a purchase without the wallet installed.**
 
-To do that, first validate if the Appcoins BDS Wallet is installed.
+To do that, first validate if the Appcoins Wallet is installed.
 ```
 if (!hasWalletInstalled(this)) {
     showWalletInstallDialog(this,
@@ -37,7 +37,7 @@ if (!hasWalletInstalled(this)) {
 }
 ```
 
-To check if the AppCoins BDS Wallet is installed, try to obtain the information for the wallet applicationId.
+To check if the AppCoins Wallet is installed, try to obtain the information for the wallet applicationId.
 It can be done with the following.
 ```
   public static boolean hasWalletInstalled(Context context) {
@@ -70,11 +70,11 @@ If you follow with the use of the code above the resources below are required.
 ```
   <string name="install">INSTALL</string>
   <string name="skip">SKIP</string>
-  <string name="install_wallet_from_iab">To pay for in-app items, you need to install the AppCoins BDS Wallet.</string>
+  <string name="install_wallet_from_iab">To pay for in-app items, you need to install the AppCoins Wallet.</string>
   <string name="wallet_missing">AppCoins Wallet Missing</string>
 ```
 
-The following method is the one used to redirect the user to AppCoins BDS Wallet store page. 
+The following method is the one used to redirect the user to AppCoins Wallet store page. 
 ```
 @NonNull private static void gotoStore(Context activity) {
     String appPackageName = "com.appcoins.wallet";
@@ -131,7 +131,7 @@ When calling [getPaymentIntent method](https://github.com/Aptoide/appcoins-iab-s
 String payload = PayloadHelper.buildIntentPayload("developer_ethereum_address","developer_payload")
 Bundle buyIntentBundle = mService.getBuyIntent(3, mContext.getPackageName(), sku, itemType, payload);
 ```
-In order to get your developer's Ethereum wallet address, go to [BDS Back Office -> Wallet -> Deposit APPC](https://blockchainds.com/wallet/depositAppc) and click on "copy to clipboard button".
+In order to get your developer's Ethereum wallet address, go to [Catappult Back Office -> Wallet -> Deposit APPC](https://developers.catappult.io/wallet/depositAppc) and click on "Copy" button.
 
 ### 4. Purchase Broadcast
 
