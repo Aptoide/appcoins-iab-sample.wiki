@@ -1,9 +1,8 @@
 
 AppCoins Catappult implementation:
-* [IAP integration: Android snippets ](https://github.com/Aptoide/appcoins-iab-sample/wiki/IAP-integration-(snippets))
-* [IAP integration: Unity plugin](https://github.com/Aptoide/bds-unity-plugin/wiki)
-* [Rewards/User acquisition code integration (SDK) ](https://github.com/Aptoide/bds-sdk/wiki)
+* [IAP integration: Android Billing SDK ](https://docs.catappult.io/docs/native-android-sdk)
+* [Rewards/User acquisition code integration (SDK) ](https://docs.catappult.io/docs/android-sdk)
 
 Testing:
-   * [IAP testing](https://github.com/Aptoide/appcoins-iab-sample/wiki/IAP-testing)
-   * [Rewards/User acquisition testing](https://github.com/Aptoide/appcoins-iab-sample/wiki/Rewards-testing)
+   * [IAP testing](https://docs.catappult.io/docs/testing-iap)
+   * [Rewards/User acquisition testing](https://docs.catappult.io/docs/testing-rewards)
