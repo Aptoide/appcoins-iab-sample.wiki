@@ -1,0 +1,1 @@
+<script src="https://gist.github.com/Terux101/be1a1c3b2b6bb5a4d2b8ec66f0b83214.js"></script>
